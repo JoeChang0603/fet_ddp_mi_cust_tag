@@ -1,0 +1,25 @@
+
+bundle:
+  name: dcb_capped_risk
+
+
+include:
+  # Include workflow resources of the demo project
+  # Defines workflow for model training -> validation -> deployment
+  - ./databricks-resources/test_connection.yml
+
+
+
+
+# Environment specific values for workspace
+environments:
+  dev:
+    default: true
+    workspace:
+      host: https://adb-6748704777045471.11.azuredatabricks.net
+      file_path: /prod/dcb_capped_risk
+
+  prod:
+    workspace:
+      host: https://adb-7302419843713128.8.azuredatabricks.net
+      file_path: /prod/dcb_capped_risk

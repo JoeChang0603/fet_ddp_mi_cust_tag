@@ -1,0 +1,21 @@
+#permissions: &permissions
+#  permissions:
+#    - level: CAN_VIEW
+#      group_name: idtt-003
+#    - level: CAN_MANAGE
+#      group_name: channel_dbadm_group
+
+resources:
+  jobs:
+    test_connection:
+      name: test_connection
+      email_notifications:
+        on_failure:
+          - millytseng@fareastone.com.tw
+        no_alert_for_skipped_runs: true
+      tasks:
+        - task_key: test_connection
+          notebook_task:
+            notebook_path: /tools/Data Migration/chnl_fullTableMove_Local2Azure
+            source: WORKSPACE
+          existing_cluster_id: prod_digital_cluster_id

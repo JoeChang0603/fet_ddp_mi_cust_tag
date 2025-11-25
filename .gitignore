@@ -1,0 +1,59 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Pip / Build / Distribution
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Environments
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+
+# VSCode 專屬
+.vscode/
+.code-workspace
+
+# OS 自動產物
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs & temporary
+*.log
+*.tmp
+*.bak
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Local test/output/cache
+*.sqlite3
+.cache/
+__results__/
+test_output/
+
+# mypy / pyright / pylint / coverage / profiling
+.mypy_cache/
+.pyright/
+.pytest_cache/
+coverage.xml
+htmlcov/
+.prof
+
+# Ignore user secrets or keys
+secrets.json
+config.yaml
+credentials.json
+
+# 忽略 CSV 資料檔案
+*.csv
